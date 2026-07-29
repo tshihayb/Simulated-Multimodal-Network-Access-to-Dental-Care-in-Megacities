@@ -58,7 +58,7 @@ Field-level documentation for every file is in **[DATA_DICTIONARY.md](DATA_DICTI
 
 | File | What it is | Source |
 |---|---|---|
-| `all facilities.xlsx` | Dental-facility inventory: 910 facilities, 10 fields (766 provide dental services). | Author-compiled field/registry data |
+| `all facilities.xlsx` | Dental-facility inventory: 910 facilities, 10 fields (766 provide dental services). | **876 private**: field-census source study (Zenodo [10.5281/zenodo.21658240](https://doi.org/10.5281/zenodo.21658240), CC BY 4.0); **34 public**: Saudi MoH. See [provenance](#facility-data-provenance--cite-the-source). |
 | `2025_06_22_List_of_Riyadh_dsitricts_stripped_of_population.xlsx` | District name / region reference list, **stripped of population**. | Author-compiled |
 | `districts.geojson` | District boundary polygons. | Riyadh open data |
 | `metro-stations-...2024.geojson` | Riyadh Metro stations. | Riyadh open data |
@@ -149,6 +149,21 @@ Archived on Zenodo: **[10.5281/zenodo.21381692](https://doi.org/10.5281/zenodo.2
 (concept DOI; always resolves to the latest version).
 See **[CITATION.cff](CITATION.cff)** (GitHub's "Cite this repository" button).
 Please also cite the accompanying manuscript once published.
+
+### Facility-data provenance — cite the source
+
+The **private** dental facilities in `all facilities.xlsx` (876 records, 732 providing
+dental services) are **not original to this repository**: they are the field-validated
+census from a separate source study, reused here under CC BY 4.0. **If you use the
+facility data, cite that source dataset (and its article), not only this repository:**
+
+> Alshihayb TS, Aldossri M. *Spatial Sampling Framework for Dental Facilities — Riyadh*
+> [data and code]. Zenodo; 2026. <https://doi.org/10.5281/zenodo.21658240> (CC BY 4.0).
+> Companion article: *Validating Dental Sampling Frames in Rapidly Expanding Cities:
+> The Riyadh Case*, JDR Clinical & Translational Research, 2026.
+
+The 34 **public** facilities were compiled from the Saudi Ministry of Health for this
+study. (Confirm the source study's exact authors/DOI against its own `CITATION.cff`.)
 
 ## Releasing / minting a DOI
 

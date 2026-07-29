@@ -15,6 +15,14 @@ Of the 910 facilities, **766 provide dental services** (732 private + 34
 public); the remaining 144 are non-dental facilities retained for context.
 Ownership overall: 876 private, 34 public.
 
+> **Provenance.** The **876 private** facilities (including the 732 with dental
+> services) are the field-validated census from a separate source study, reused here
+> under CC BY 4.0: Alshihayb TS, Aldossri M., *Spatial Sampling Framework for Dental
+> Facilities — Riyadh*, Zenodo <https://doi.org/10.5281/zenodo.21658240>. The **34
+> public** facilities were compiled from the Saudi Ministry of Health for this study.
+> If you use the facility data, please cite that source dataset (and its companion
+> article), not only this repository.
+
 | Column | Type | Description | Values / code list |
 |---|---|---|---|
 | `id` | integer | Facility identifier (unique within the file). | n/a |

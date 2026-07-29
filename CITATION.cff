@@ -47,3 +47,25 @@ keywords:
   - "road network distance"
   - "Riyadh"
   - "reproducible research"
+references:
+  # Source of the private dental-facility census reused in Data/all facilities.xlsx.
+  # Confirm author list / DOIs against that repository's own CITATION.cff.
+  - type: data
+    title: "Spatial Sampling Framework for Dental Facilities — Riyadh"
+    doi: "10.5281/zenodo.21658240"
+    year: 2026
+    authors:
+      - given-names: "Talal S."
+        family-names: Alshihayb
+      - given-names: "M."
+        family-names: Aldossri
+    notes: "Source dataset for the field-validated private dental-facility census. Cite this if you use the facility data."
+  - type: article
+    title: "Validating Dental Sampling Frames in Rapidly Expanding Cities: The Riyadh Case"
+    journal: "JDR Clinical & Translational Research"
+    year: 2026
+    authors:
+      - given-names: "Talal S."
+        family-names: Alshihayb
+      - given-names: "M."
+        family-names: Aldossri

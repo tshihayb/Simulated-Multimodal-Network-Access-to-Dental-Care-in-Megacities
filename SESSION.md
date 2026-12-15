@@ -1,44 +1,39 @@
-# Computational environment
+# Software versions
 
-The analysis was run with **R 4.5.2 (2025-10-31 ucrt)** on
-`x86_64-w64-mingw32` (Windows). The package versions used are listed below.
-To reproduce the environment, install R 4.5.2 and these packages from CRAN
-(the geospatial packages `dodgr`, `osmextract`, `sf`, and `lwgeom` have system-level
-dependencies: GDAL, GEOS, PROJ).
+The results of version 2.0.0 were computed, and reproduced in testing, with the versions below (Windows 11, 64-bit).
 
-| Package | Version | | Package | Version |
-|---|---|---|---|---|
-| dodgr | 0.4.3 | | osmdata | 0.3.0 |
-| dplyr | 1.1.4 | | osmextract | 0.5.3 |
-| flextable | 0.9.10 | | patchwork | 1.3.2 |
-| ggh4x | 0.3.1 | | purrr | 1.2.1 |
-| ggnewscale | 0.5.2 | | ragg | 1.5.0 |
-| ggplot2 | 4.0.2 | | readxl | 1.4.5 |
-| ggspatial | 1.1.10 | | scales | 1.4.0 |
-| htmlwidgets | 1.6.4 | | sf | 1.0-24 |
-| igraph | 2.2.1 | | stringr | 1.6.0 |
-| janitor | 2.2.1 | | tibble | 3.3.1 |
-| labelled | 2.16.0 | | tidyr | 1.3.2 |
-| leaflet | 2.2.3 | | tidyverse | 2.0.0 |
-| lwgeom | 0.2-15 | | units | 1.0-0 |
-| magick | 2.9.0 | | viridisLite | 0.4.3 |
-| matrixStats | 1.5.0 | | | |
-| mice | 3.19.0 | | | |
-| officer | 0.7.3 | | | |
+- R 4.5.2
+- Python 3.14.4 with numpy 2.4.6, Pillow 12.2.0 and shapely 2.1.2 (step 04, the hour-of-the-week figure, Figure 1 and the records of the regions and the sampling are written in Python)
+- Google Chrome (headless), to render Supplementary Appendix Figure 23 at print size
 
-`grid`, `stats`, and `tools` ship with base R.
+## R packages used by the code
 
-## Notes on the geometry engine
+| Package | Version |
+|---|---|
+| codetools | 0.2-20 |
+| data.table | 1.18.2.1 |
+| dodgr | 0.4.3 |
+| dplyr | 1.1.4 |
+| ggh4x | 0.3.1 |
+| ggnewscale | 0.5.2 |
+| ggplot2 | 4.0.2 |
+| ggrepel | 0.9.8 |
+| ggspatial | 1.1.10 |
+| igraph | 2.2.1 |
+| jsonlite | 2.0.0 |
+| magick | 2.9.0 |
+| matrixStats | 1.5.0 |
+| patchwork | 1.3.2 |
+| ragg | 1.5.0 |
+| RcppParallel | 5.1.11-1 |
+| readxl | 1.4.5 |
+| S7 | 0.2.1 |
+| scales | 1.4.0 |
+| sf | 1.0-24 |
+| sfheaders | 0.4.5 |
+| stringr | 1.6.0 |
+| tibble | 3.3.1 |
+| tidyr | 1.3.2 |
+| viridisLite | 0.4.3 |
 
-The main script forces the planar GEOS engine for lon/lat polygon validation:
-
-```r
-sf::sf_use_s2(FALSE)
-```
-
-This is only needed on machines where an OS security policy (e.g. Windows Smart
-App Control) blocks the unsigned `s2.dll`. All quantitative work is done in
-projected UTM (EPSG:32638), which never uses s2, so results are unaffected. If
-your machine loads `s2.dll` fine, this line can be removed.
-
-To capture your own environment, run `sessionInfo()` after loading the packages.
+The route searches use dodgr with `heap = "set"`, which finds the exact shortest routes; other heaps of dodgr 0.4.3 can miss some.

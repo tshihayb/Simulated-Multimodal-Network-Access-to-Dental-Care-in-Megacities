@@ -1,49 +1,29 @@
-# =============================================================================
-# RESTRICTED / NON-DISTRIBUTABLE DATA  — never commit
-# =============================================================================
-# Per-district population for Riyadh is GASTAT-restricted and must not be shared.
-# Only the *stripped* districts file (names/region, no population) is distributed.
+# Restricted data: never commit (GASTAT per-district population; see README)
 2025_06_22_List_of_Riyadh_dsitricts.xlsx
-*_List_of_Riyadh_dsitricts.xlsx
-!*_stripped_of_population.xlsx
-# Any other file that names "population" (defensive) — but keep the stripped file.
+*_List_of_Riyadh_dsitricts*.xlsx
 *population*.xlsx
-!*stripped_of_population.xlsx
 
-# =============================================================================
-# LARGE INPUTS — obtain from source (see README), do not track
-# =============================================================================
-# OpenStreetMap extract (~244 MB, exceeds GitHub's 100 MB limit) — Geofabrik.
+# Data that are not ours to share: never commit (see README, "Inputs that are not shared")
+Data/tomtom_hourly_speeds.csv
+Data/google_answers/
+Data/building_layers/
+*official*district*.geojson
+*districts190*
+
+# Downloaded or made by the scripts: not tracked
+data_record/
+outputs/
 *.osm.pbf
 *.pbf
 
-# =============================================================================
-# REGENERABLE INTERMEDIATES — produced by the scripts, some population-derived
-# =============================================================================
-graph_*.rds
-graph_w_*.rds
-roads_sf_*.rds
-random_points_*.rds
-sample_test_results*.rds
-travel_time_*.rds
-R13_*.rds
-R14_*.rds
-table1_new_anchors_*.rds
-clinics_geo_*.rds
-missing_routes_debug.rds
-# ...but keep the one small processed transit input that we DO ship:
-!riyadh_bus_routes_by_code.rds
-
-# =============================================================================
-# RUN LOGS, SECRETS, OS / EDITOR CRUFT
-# =============================================================================
-run_log.txt
+# Run logs, secrets, editor and system files
 *.log
 .Renviron
 .env
 *.pem
 *.key
 *.pyc
+__pycache__/
 .Rhistory
 .RData
 .Rproj.user/

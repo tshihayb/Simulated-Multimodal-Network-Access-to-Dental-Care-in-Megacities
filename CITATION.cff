@@ -1,42 +1,41 @@
 cff-version: 1.2.0
-message: "If you use this software or data, please cite it as below."
+message: "If you use this code or its data, please cite the article (preferred citation) and this deposit."
 title: "Simulated Multimodal Network Access to Dental Care in Megacities"
 abstract: >-
-  R code and public input data for a simulation study of multimodal
-  public-transit (walking, metro, and bus/BRT) versus private-car access to
-  dental facilities in Riyadh, Saudi Arabia. Includes the facility inventory,
-  transit and district reference layers, and the analysis scripts used to
-  compute network travel times, transit-vs-car competitiveness, break-even car
-  speeds, and their robustness.
+  R and Python code and public inputs for a simulation of multimodal public
+  transit (walking, metro, bus and rapid bus) against the private car for
+  reaching dental facilities in Riyadh, Saudi Arabia. Version 2.0.0 reproduces
+  the article's final results for the uniform sample of 10,000 origins; the
+  road, walking and transit networks and other large inputs are in a separate
+  data record.
 type: software
 authors:
   - given-names: "Talal S."
-    family-names: Alshihayb
+    family-names: "Alshihayb"
     orcid: "https://orcid.org/0000-0001-5750-4144"
-  - given-names: Musfer
-    family-names: Aldossri
-  - given-names: Adhwaa
-    family-names: Aldghim
+  - given-names: "Musfer"
+    family-names: "Aldossri"
+  - given-names: "Adhwaa"
+    family-names: "Aldghim"
   - given-names: "Shatha Saad"
-    family-names: Alasmary
+    family-names: "Alasmary"
   - given-names: "Fahad Khalid"
-    family-names: Almasoudi
+    family-names: "Almasoudi"
   - given-names: "Rawaf Fouad"
-    family-names: Alghamdi
+    family-names: "Alghamdi"
   - given-names: "Dana Khalid"
-    family-names: Albassri
+    family-names: "Albassri"
   - given-names: "Hajar Saleh"
-    family-names: Alowayyid
-# ORCIDs: add `orcid: "https://orcid.org/...."` under each author where available.
-version: "1.0.0"
-date-released: "2026-07-15"
+    family-names: "Alowayyid"
+version: "2.0.0"
+date-released: "2026-12-15"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.21381692"
-    description: "Concept DOI (all versions)"
+    description: "Concept DOI of this software (all versions)"
   - type: doi
-    value: "10.5281/zenodo.21381693"
-    description: "Version DOI (v1.0.0)"
+    value: "10.5281/zenodo.25231026"
+    description: "The data record: networks, points and intermediate results (ODbL)"
 license: MIT
 repository-code: "https://github.com/tshihayb/Simulated-Multimodal-Network-Access-to-Dental-Care-in-Megacities"
 keywords:
@@ -47,25 +46,117 @@ keywords:
   - "road network distance"
   - "Riyadh"
   - "reproducible research"
+preferred-citation:
+  type: article
+  title: "Simulated Multimodal Network Access to Dental Care in Megacities"
+  journal: "Community Dentistry and Oral Epidemiology"
+  doi: "10.1111/cdoe.70131"
+  authors:
+    - given-names: "Talal S."
+      family-names: "Alshihayb"
+      orcid: "https://orcid.org/0000-0001-5750-4144"
+    - given-names: "Musfer"
+      family-names: "Aldossri"
+    - given-names: "Adhwaa"
+      family-names: "Aldghim"
+    - given-names: "Shatha Saad"
+      family-names: "Alasmary"
+    - given-names: "Fahad Khalid"
+      family-names: "Almasoudi"
+    - given-names: "Rawaf Fouad"
+      family-names: "Alghamdi"
+    - given-names: "Dana Khalid"
+      family-names: "Albassri"
+    - given-names: "Hajar Saleh"
+      family-names: "Alowayyid"
 references:
-  # Source of the private dental-facility census reused in Data/all facilities.xlsx.
-  # Confirm author list / DOIs against that repository's own CITATION.cff.
   - type: data
-    title: "Spatial Sampling Framework for Dental Facilities — Riyadh"
+    title: "Spatial Sampling Framework for Dental Facilities: Riyadh"
     doi: "10.5281/zenodo.21658240"
     year: 2026
+    notes: "Source of the private dental-facility census in Data/all facilities.xlsx. Please cite it if you use the facility data."
     authors:
       - given-names: "Talal S."
-        family-names: Alshihayb
-      - given-names: "M."
-        family-names: Aldossri
-    notes: "Source dataset for the field-validated private dental-facility census. Cite this if you use the facility data."
+        family-names: "Alshihayb"
+        orcid: "https://orcid.org/0000-0001-5750-4144"
+      - given-names: "Musfer"
+        family-names: "Aldossri"
+      - given-names: "Shatha Saad"
+        family-names: "Alasmary"
+      - given-names: "Hajar Saleh"
+        family-names: "Alowayyid"
+      - given-names: "Dana Khalid"
+        family-names: "Albassri"
+      - given-names: "Fahad Khalid"
+        family-names: "Almasoudi"
+      - given-names: "Bassam"
+        family-names: "Alenazi"
+      - given-names: "Hatim Abdulaziz"
+        family-names: "Najmi"
+      - given-names: "Turki K"
+        family-names: "Aloraini"
+      - given-names: "Alwaleed S"
+        family-names: "Alsudais"
+      - given-names: "Saud"
+        family-names: "Almojel"
+      - given-names: "Mohammed Y"
+        family-names: "AlGammlas"
+      - given-names: "Mohammed Fareed"
+        family-names: "Alem"
+      - given-names: "Abdullah M"
+        family-names: "Albaiz"
+      - given-names: "Faisal A"
+        family-names: "Alhelal"
+      - given-names: "Rawaf Fouad"
+        family-names: "Alghamdi"
+      - given-names: "Ahmed I"
+        family-names: "Almanqur"
+      - given-names: "Khalid W"
+        family-names: "Alrashed"
+      - given-names: "Abdulaziz M"
+        family-names: "Halwani"
   - type: article
-    title: "Validating Dental Sampling Frames in Rapidly Expanding Cities: The Riyadh Case"
+    title: "Validating Dental Sampling Frames in Rapidly Expanding Cities: Riyadh Case"
     journal: "JDR Clinical & Translational Research"
     year: 2026
+    doi: "10.1177/23800844261488852"
     authors:
       - given-names: "Talal S."
-        family-names: Alshihayb
-      - given-names: "M."
-        family-names: Aldossri
+        family-names: "Alshihayb"
+        orcid: "https://orcid.org/0000-0001-5750-4144"
+      - given-names: "Musfer"
+        family-names: "Aldossri"
+      - given-names: "Shatha Saad"
+        family-names: "Alasmary"
+      - given-names: "Hajar Saleh"
+        family-names: "Alowayyid"
+      - given-names: "Dana Khalid"
+        family-names: "Albassri"
+      - given-names: "Fahad Khalid"
+        family-names: "Almasoudi"
+      - given-names: "Bassam"
+        family-names: "Alenazi"
+      - given-names: "Hatim Abdulaziz"
+        family-names: "Najmi"
+      - given-names: "Turki K"
+        family-names: "Aloraini"
+      - given-names: "Alwaleed S"
+        family-names: "Alsudais"
+      - given-names: "Saud"
+        family-names: "Almojel"
+      - given-names: "Mohammed Y"
+        family-names: "AlGammlas"
+      - given-names: "Mohammed Fareed"
+        family-names: "Alem"
+      - given-names: "Abdullah M"
+        family-names: "Albaiz"
+      - given-names: "Faisal A"
+        family-names: "Alhelal"
+      - given-names: "Rawaf Fouad"
+        family-names: "Alghamdi"
+      - given-names: "Ahmed I"
+        family-names: "Almanqur"
+      - given-names: "Khalid W"
+        family-names: "Alrashed"
+      - given-names: "Abdulaziz M"
+        family-names: "Halwani"

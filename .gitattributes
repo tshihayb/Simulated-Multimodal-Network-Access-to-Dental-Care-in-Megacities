@@ -1,0 +1,3 @@
+# The data files are kept byte for byte as deposited: the code checks each one's MD5 fingerprint before use,
+# so git must never change their line endings, whatever the computer's settings.
+Data/** -text

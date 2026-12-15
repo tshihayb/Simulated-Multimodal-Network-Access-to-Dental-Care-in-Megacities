@@ -1,0 +1,70 @@
+{
+  "upload_type": "software",
+  "title": "Simulated Multimodal Network Access to Dental Care in Megacities",
+  "version": "2.0.0",
+  "description": "<p>R and Python code and public inputs for the article <em>Simulated Multimodal Network Access to Dental Care in Megacities</em> (Community Dentistry and Oral Epidemiology, doi:10.1111/cdoe.70131): a simulation of multimodal public transit (walking, metro, bus and rapid bus) against the private car for reaching 766 dental facilities in Riyadh, Saudi Arabia.</p><p>Version 2.0.0 reproduces the article's final results for the uniform sample of 10,000 origins: Table 1, Figures 2 to 4, and the uniform results in the text and the Supplementary Appendix. The road, walking and transit networks, the OpenStreetMap extract and the intermediate results are in a separate data record (doi:10.5281/zenodo.25231026, ODbL). Results from the population-weighted sample, the maps drawn on the official district map, the hour-of-the-week figure and the agreement table with Google Maps need inputs that cannot be shared; README.md explains each.</p><p>Code: MIT licence. Data in Data/: CC BY 4.0 for the authors' data; third-party files keep their own terms (DATA_LICENSE.md).</p>",
+  "creators": [
+    {
+      "name": "Alshihayb, Talal S.",
+      "orcid": "0000-0001-5750-4144"
+    },
+    {
+      "name": "Aldossri, Musfer"
+    },
+    {
+      "name": "Aldghim, Adhwaa"
+    },
+    {
+      "name": "Alasmary, Shatha Saad"
+    },
+    {
+      "name": "Almasoudi, Fahad Khalid"
+    },
+    {
+      "name": "Alghamdi, Rawaf Fouad"
+    },
+    {
+      "name": "Albassri, Dana Khalid"
+    },
+    {
+      "name": "Alowayyid, Hajar Saleh"
+    }
+  ],
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "dental care access",
+    "public transit",
+    "multimodal accessibility",
+    "spatial analysis",
+    "road network distance",
+    "Riyadh",
+    "reproducible research"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1111/cdoe.70131",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.25231026",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.21658240",
+      "relation": "isDerivedFrom",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1177/23800844261488852",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}

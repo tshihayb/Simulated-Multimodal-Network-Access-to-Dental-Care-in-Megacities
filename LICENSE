@@ -21,5 +21,6 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 -------------------------------------------------------------------------------
-NOTE: The MIT license above covers the SOURCE CODE only (the R scripts in
-Code/). The DATA files in Data/ are licensed separately — see DATA_LICENSE.md.
+NOTE: The MIT license above covers the SOURCE CODE only (the R and Python
+scripts in Code/). The DATA files in Data/ are licensed separately: see
+DATA_LICENSE.md.
